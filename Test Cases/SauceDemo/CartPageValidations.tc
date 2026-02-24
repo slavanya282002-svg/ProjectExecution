@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Call InventoryPageVerification_AddToCart, navigate to cart, validate cart page UI and remove the added item.</description>
+   <name>CartPageValidations</name>
+   <tag>GenAI</tag>
+   <comment></comment>
+   <origin>STUDIOASSIST</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b466bf1b-6137-45ea-b531-a4eeee71a417</testCaseGuid>
+</TestCaseEntity>

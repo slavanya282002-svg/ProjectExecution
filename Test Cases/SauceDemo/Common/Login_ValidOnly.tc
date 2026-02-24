@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Reusable step: perform valid login to SauceDemo and verify Inventory page is displayed.</description>
+   <name>Login_ValidOnly</name>
+   <tag>GenAI</tag>
+   <comment></comment>
+   <origin>STUDIOASSIST</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>7497c880-8eab-4459-bb4e-fe5d9377a700</testCaseGuid>
+</TestCaseEntity>

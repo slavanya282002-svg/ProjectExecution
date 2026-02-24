@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Validate valid login + logout; then validate invalid login shows error message. Browser open/close handled by listener.</description>
+   <name>Login</name>
+   <tag>GenAI</tag>
+   <comment></comment>
+   <origin>STUDIOASSIST</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>5064aa62-defd-43e7-9ae6-7c11986ca566</testCaseGuid>
+</TestCaseEntity>
